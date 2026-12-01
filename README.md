@@ -16,6 +16,10 @@ SalaryCalc Pro is a responsive salary-planning web application that helps an ind
 
 [**View SalaryCalc Pro – Live Application**](https://pauldeveloper73.github.io/salary-calculator/)
 
+<p align="center">
+  <img src="assets/dashboard.jpg" alt="Salary calc Pro System banner" width="100%" />
+</p>
+
 ---
 
 ## Contents
